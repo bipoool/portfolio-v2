@@ -1,0 +1,7 @@
+version: "3.9"
+
+services:
+  portfolio-v2:
+    image: vipuldockerhub/portfolio-v2:1.0.0
+    ports:
+      - "4175:3000"
