@@ -26,7 +26,7 @@ export function AboutSection() {
                 <b className='text-accent-purple'>Go, Java &amp; JavaScript</b>
                 , and I explore modern{' '}
                 <b className='text-accent-purple'>
-                  DevOps practices, infrastructure management
+                  infrastructure management
                 </b>{' '}
                 and <b className='text-accent-purple'>database internals</b>{' '}
                 in my free time.
@@ -34,9 +34,9 @@ export function AboutSection() {
               <p>
                 Hi Everyone, I am{' '}
                 <span className='text-accent-cyan'>Vipul Gupta</span> from{' '}
-                <span className='text-accent-cyan'>Delhi, India</span>. I am
-                currently employed as a Senior Software Engineer at
-                AdPushup. I completed my B.Tech from Delhi Technological
+                <span className='text-accent-cyan'>Bengaluru, India</span>. I am
+                currently employed as a Member of Technical Staff at
+                Packed, Inc. I completed my B.Tech from Delhi Technological
                 University.
               </p>
               <p>Apart from coding, some other activities that I love to do:</p>

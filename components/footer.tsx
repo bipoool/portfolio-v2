@@ -66,8 +66,8 @@ export function Footer() {
             <div className='space-y-4'>
               <h3 className='text-primary font-semibold'>About</h3>
               <p className='text-secondary text-sm leading-relaxed'>
-                Delhi, India. Currently a Senior Software Engineer at
-                AdPushup. B.Tech from Delhi Technological University.
+                Bengaluru, India. Currently a Member of Technical Staff at
+                Packed, Inc. B.Tech from Delhi Technological University.
               </p>
               <p className='text-sm text-purple-400 italic'>
                 &ldquo;Life is a bug, don&apos;t fix it.&rdquo;
