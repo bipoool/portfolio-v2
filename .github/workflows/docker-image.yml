@@ -32,4 +32,4 @@ jobs:
           push: true
           platforms: linux/amd64,linux/arm64
           tags: |
-            vipuldockerhub/portfolio-v2:1.0.0
+            vipuldockerhub/portfolio-v2:latest
