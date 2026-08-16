@@ -4,4 +4,4 @@ services:
   portfolio-v2:
     image: vipuldockerhub/portfolio-v2:latest
     ports:
-      - "4175:3000"
+      - "4174:3000"
